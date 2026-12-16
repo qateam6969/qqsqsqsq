@@ -1,0 +1,13 @@
+name = "hitwicket-banner"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Fonts are bundled into the Worker as raw bytes
+[[rules]]
+type = "Data"
+globs = ["**/*.ttf"]
+fallthrough = true
+
+[vars]
+LOGO_URL = "https://cdn.octathorpeweb.com/v1/webstore/hitwicket-logo.png"
+# Optional: set a secret with  npx wrangler secret put BANNER_KEY  and the sheet's banner link must carry &k=<key>
